@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Фоновый паттерн Seedmash: тёплый тёмный фон и волны оранжево-жёлтой гаммы -->
+  <rect width="400" height="400" fill="#2B1D10"/>
+  <g fill="none" stroke-linecap="round" stroke-width="2">
+    <path d="M-20 24 q 50 -14 100 0 t 100 0 t 100 0 t 100 0 t 100 0" stroke="#FBBF24" opacity=".18"/>
+    <path d="M-20 58 q 50 14 100 0 t 100 0 t 100 0 t 100 0 t 100 0" stroke="#F97316" opacity=".16"/>
+    <path d="M-20 92 q 50 -14 100 0 t 100 0 t 100 0 t 100 0 t 100 0" stroke="#FBBF24" opacity=".13"/>
+    <path d="M-20 126 q 50 14 100 0 t 100 0 t 100 0 t 100 0 t 100 0" stroke="#FFC53D" opacity=".17"/>
+    <path d="M-20 160 q 50 -14 100 0 t 100 0 t 100 0 t 100 0 t 100 0" stroke="#F97316" opacity=".14"/>
+    <path d="M-20 194 q 50 14 100 0 t 100 0 t 100 0 t 100 0 t 100 0" stroke="#FBBF24" opacity=".18"/>
+    <path d="M-20 228 q 50 -14 100 0 t 100 0 t 100 0 t 100 0 t 100 0" stroke="#F97316" opacity=".15"/>
+    <path d="M-20 262 q 50 14 100 0 t 100 0 t 100 0 t 100 0 t 100 0" stroke="#FFC53D" opacity=".13"/>
+    <path d="M-20 296 q 50 -14 100 0 t 100 0 t 100 0 t 100 0 t 100 0" stroke="#FBBF24" opacity=".17"/>
+    <path d="M-20 330 q 50 14 100 0 t 100 0 t 100 0 t 100 0 t 100 0" stroke="#F97316" opacity=".14"/>
+    <path d="M-20 364 q 50 -14 100 0 t 100 0 t 100 0 t 100 0 t 100 0" stroke="#FBBF24" opacity=".16"/>
+    <path d="M-20 396 q 50 14 100 0 t 100 0 t 100 0 t 100 0 t 100 0" stroke="#FFC53D" opacity=".12"/>
+  </g>
+</svg>

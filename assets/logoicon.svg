@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Логотип Seedmash: шестерёнка (механизация) + росток (семя) -->
+  <defs>
+    <linearGradient id="smhGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFC53D"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Зубья шестерёнки -->
+  <circle cx="256" cy="256" r="170" fill="none" stroke="url(#smhGrad)"
+          stroke-width="36" stroke-dasharray="44 45"/>
+
+  <!-- Корпус шестерёнки -->
+  <circle cx="256" cy="256" r="136" fill="none" stroke="url(#smhGrad)" stroke-width="56"/>
+
+  <!-- Центральный диск -->
+  <circle cx="256" cy="256" r="108" fill="#241810"/>
+
+  <!-- Росток: стебель -->
+  <path d="M256 336 L256 226" stroke="#FFD23F" stroke-width="26"
+        stroke-linecap="round" fill="none"/>
+
+  <!-- Левый лист -->
+  <path d="M256 248 C 230 242 204 224 194 196 C 226 188 252 212 256 248 Z" fill="#FFD23F"/>
+
+  <!-- Правый лист -->
+  <path d="M256 248 C 282 242 308 224 318 196 C 286 188 260 212 256 248 Z" fill="#FFC93C"/>
+</svg>

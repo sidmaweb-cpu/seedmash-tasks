@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seedmash Tasks</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logoicon.svg">
+  <!-- Округлые шрифты Nunito (текст) и Rubik (заголовки) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Экран авторизации -->
+  <div id="login-screen" class="login-screen hidden">
+    <div class="login-card">
+      <img src="assets/logoicon.svg" alt="Seedmash" class="login-logo">
+      <h1 class="login-title">Seedmash <span>Tasks</span></h1>
+      <p class="login-sub">Внутренний трекер проектов и задач</p>
+
+      <form id="login-form" novalidate>
+        <label class="field">
+          <span>Электронная почта</span>
+          <input type="email" id="login-email" autocomplete="username" placeholder="you@seedmash.ru" required>
+        </label>
+        <label class="field">
+          <span>Пароль</span>
+          <div class="password-wrap">
+            <input type="password" id="login-password" autocomplete="current-password" placeholder="••••••••" required>
+            <button type="button" class="eye-btn" id="toggle-password" title="Показать или скрыть пароль" aria-label="Показать пароль">👁</button>
+          </div>
+        </label>
+        <div id="login-error" class="form-error hidden">Неправильная почта или пароль</div>
+        <button type="submit" class="btn btn-primary btn-block">Войти</button>
+      </form>
+
+      <div class="demo-hint">
+        <strong>Демо-доступы:</strong>
+        <code>admin@seedmash.ru / admin2026</code> — администратор<br>
+        <code>max@seedmash.ru / max2026</code> — руководитель<br>
+        <code>ilya@seedmash.ru / ilya2026</code> — сотрудник
+      </div>
+    </div>
+  </div>
+
+  <!-- Основное приложение -->
+  <div id="app" class="app hidden">
+    <div id="overlay" class="overlay hidden"></div>
+
+    <!-- Боковое меню -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-brand">
+        <img src="assets/logoicon.svg" alt="" class="brand-icon">
+        <span class="brand-word">Seedmash<em>Tasks</em></span>
+      </div>
+      <nav id="sidebar-nav" class="sidebar-nav"></nav>
+      <div class="sidebar-footer" id="sidebar-footer"></div>
+    </aside>
+
+    <!-- Рабочая область -->
+    <div class="main-col">
+      <header class="topbar">
+        <button id="menu-btn" class="icon-btn menu-btn" aria-label="Меню">☰</button>
+
+        <div class="search-box">
+          <input type="search" id="global-search" placeholder="Поиск задач, проектов, сотрудников…" autocomplete="off">
+          <div id="search-results" class="search-results hidden"></div>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="bell-wrap">
+            <button id="bell-btn" class="icon-btn bell-btn" aria-label="Уведомления">
+              🔔<span id="bell-badge" class="badge hidden">0</span>
+            </button>
+            <div id="bell-dropdown" class="bell-dropdown hidden"></div>
+          </div>
+          <button id="avatar-btn" class="avatar-btn" title="Профиль"></button>
+        </div>
+      </header>
+
+      <main id="view" class="view"></main>
+    </div>
+  </div>
+
+  <!-- Контейнер модальных окон -->
+  <div id="modal-root"></div>
+  <!-- Контейнер всплывающих сообщений -->
+  <div id="toast-root" class="toast-root"></div>
+
+  <script src="js/seed.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
